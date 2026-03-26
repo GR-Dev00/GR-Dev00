@@ -1,5 +1,18 @@
 ## Hi there 👋
 
+## Redes Sociais
+
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:eogustas08@gmail.com)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/gerri2.0)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/seuusuario)
+
+## Linguagens
+
+![My skills](https://skillicons.dev/icons?i=js,git,github,visualstudio)
+
+  <a href="https://www.credly.com/badges/a317a18e-fc10-4b00-9e91-ac9531e37429/public_url">
+    <img src="https://images.credly.com/size/340x340/images/af8c6b4e-fc31-47c4-8dcb-eb7a2065dc5b/I2CS__1_.png" width="100" style="margin-right: 10px;"/>
+  </a>
 <!--
 **GR-Dev00/GR-Dev00** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
